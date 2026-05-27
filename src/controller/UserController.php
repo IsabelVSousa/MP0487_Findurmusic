@@ -2,6 +2,7 @@
 
 require_once 'Database.php';
 
+//first commit
 
 //Check if form is submitted
 $user = new UserController();
